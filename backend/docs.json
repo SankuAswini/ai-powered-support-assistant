@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password by going to Settings > Security > Reset Password. Enter your registered email address and you will receive a password reset link within 5 minutes. The link expires after 24 hours. If you don't receive the email, check your spam folder."
+  },
+  {
+    "title": "Refund Policy",
+    "content": "Refunds are allowed within 7 days of purchase. To request a refund, go to Account > Orders > Select Order > Request Refund. Refunds are processed within 5-7 business days to your original payment method. Digital products are non-refundable once downloaded."
+  },
+  {
+    "title": "Contact Support",
+    "content": "You can contact support via email at support@company.com or call 1-800-000-0000. Support is available Monday to Friday, 9 AM to 6 PM EST. For urgent issues, use the live chat option on our website. Average response time is 2-4 hours."
+  },
+  {
+    "title": "Shipping Policy",
+    "content": "Standard shipping takes 5-7 business days. Express shipping takes 2-3 business days. Overnight shipping is available for an additional fee. Free shipping is available on orders above $50. International shipping takes 10-15 business days."
+  },
+  {
+    "title": "Cancel Subscription",
+    "content": "You can cancel your subscription anytime from Account > Billing > Cancel Plan. Your subscription will remain active until the end of the current billing period. No refunds are provided for partial months. You can reactivate your subscription anytime."
+  },
+  {
+    "title": "Change Email Address",
+    "content": "To change your email address, go to Settings > Profile > Edit Email. Enter your new email address and confirm with your password. A verification link will be sent to your new email. The change takes effect after verification."
+  },
+  {
+    "title": "Payment Methods",
+    "content": "We accept Visa, MasterCard, American Express, PayPal, and Apple Pay. You can add or remove payment methods from Account > Billing > Payment Methods. All payments are encrypted and secure. We do not store your full card details."
+  },
+  {
+    "title": "Account Deletion",
+    "content": "To delete your account, go to Settings > Account > Delete Account. Account deletion is permanent and cannot be undone. All your data will be erased within 30 days. Active subscriptions must be cancelled before deleting your account."
+  },
+  {
+    "title": "Two Factor Authentication",
+    "content": "Two factor authentication (2FA) can be enabled from Settings > Security > Enable 2FA. We support Google Authenticator and SMS verification. It is highly recommended to enable 2FA for added security. Backup codes are provided during setup."
+  },
+  {
+    "title": "Update Billing Address",
+    "content": "To update your billing address, go to Account > Billing > Billing Address. Enter your new address and click Save. This address will be used for all future invoices. Changes take effect immediately."
+  },
+  {
+    "title": "Download Invoice",
+    "content": "Invoices can be downloaded from Account > Billing > Invoice History. Select the invoice you want and click Download PDF. Invoices are available for all past transactions. You can also request invoices via email from support."
+  },
+  {
+    "title": "Upgrade Plan",
+    "content": "To upgrade your plan, go to Account > Billing > Change Plan. Select the plan you want to upgrade to and confirm payment. The upgrade takes effect immediately. You will be charged a prorated amount for the remaining billing period."
+  },
+  {
+    "title": "Downgrade Plan",
+    "content": "To downgrade your plan, go to Account > Billing > Change Plan. Select the lower plan and confirm. The downgrade takes effect at the end of the current billing period. Some features may become unavailable after downgrading."
+  },
+  {
+    "title": "Forgot Username",
+    "content": "If you forgot your username, go to the login page and click Forgot Username. Enter your registered email address and your username will be sent to you. If you still cannot login, contact support at support@company.com."
+  },
+  {
+    "title": "App Not Loading",
+    "content": "If the app is not loading, try clearing your browser cache and cookies. Make sure your browser is up to date. Try using a different browser. Disable browser extensions and try again. If the issue persists, contact support."
+  },
+  {
+    "title": "Notification Settings",
+    "content": "You can manage your notification preferences from Settings > Notifications. You can enable or disable email notifications, push notifications, and SMS alerts. You can also set the frequency of notifications such as daily or weekly digests."
+  },
+  {
+    "title": "Privacy Policy",
+    "content": "We collect only the data necessary to provide our services. We do not sell your personal data to third parties. Your data is encrypted and stored securely. You can request a copy of your data anytime from Settings > Privacy > Download My Data."
+  },
+  {
+    "title": "Data Export",
+    "content": "You can export all your data from Settings > Privacy > Download My Data. The export will be prepared within 24 hours and sent to your registered email as a ZIP file. The export includes your profile, orders, and activity history."
+  },
+  {
+    "title": "Referral Program",
+    "content": "You can refer friends using your unique referral link found in Account > Referrals. For each friend who signs up and makes a purchase, you earn $10 credit. Credits are added to your account automatically and can be used on future purchases."
+  },
+  {
+    "title": "Promo Code",
+    "content": "To apply a promo code, go to checkout and enter the code in the Promo Code field. Click Apply and the discount will be reflected in your order total. Promo codes cannot be combined with other offers. Each code can only be used once per account."
+  },
+  {
+    "title": "Free Trial",
+    "content": "We offer a 14 day free trial for all new users. No credit card is required to start the trial. At the end of the trial, you can choose a paid plan to continue. If you do not upgrade, your account will be downgraded to the free plan automatically."
+  },
+  {
+    "title": "Mobile App",
+    "content": "Our mobile app is available on iOS and Android. Search for our app name in the App Store or Google Play Store. The app supports all features available on the web. Make sure to keep the app updated for the latest features and bug fixes."
+  },
+  {
+    "title": "Browser Compatibility",
+    "content": "Our platform supports Chrome, Firefox, Safari, and Edge. We recommend using the latest version of Chrome for the best experience. Internet Explorer is not supported. Make sure JavaScript is enabled in your browser settings."
+  },
+  {
+    "title": "Account Locked",
+    "content": "Your account may be locked after multiple failed login attempts. To unlock your account, click Forgot Password on the login page and reset your password. If your account remains locked, contact support at support@company.com for assistance."
+  },
+  {
+    "title": "Change Language",
+    "content": "To change the language, go to Settings > Preferences > Language. Select your preferred language from the dropdown list. The change takes effect immediately. We currently support English, Spanish, French, German, and Japanese."
+  },
+  {
+    "title": "Dark Mode",
+    "content": "Dark mode can be enabled from Settings > Preferences > Appearance. Toggle the Dark Mode switch to enable it. Dark mode reduces eye strain in low light conditions. The setting is saved to your account and applies across all devices."
+  },
+  {
+    "title": "Storage Limit",
+    "content": "Free accounts get 5GB of storage. Basic plan includes 50GB. Pro plan includes 200GB. Enterprise plan includes unlimited storage. You can check your current storage usage from Account > Storage. Upgrade your plan to get more storage."
+  },
+  {
+    "title": "API Access",
+    "content": "API access is available on Pro and Enterprise plans. You can generate your API key from Settings > Developer > API Keys. Our API documentation is available at docs.company.com. Rate limits apply based on your plan."
+  },
+  {
+    "title": "Team Management",
+    "content": "You can add team members from Account > Team > Invite Members. Enter their email address and select their role. Roles include Admin, Editor, and Viewer. Team members will receive an invitation email to join your workspace."
+  },
+  {
+    "title": "Single Sign On",
+    "content": "Single Sign On (SSO) is available on Enterprise plans. We support SAML 2.0 and OAuth 2.0. To configure SSO, go to Settings > Security > SSO Configuration. Contact support for help setting up SSO for your organization."
+  }
+]
